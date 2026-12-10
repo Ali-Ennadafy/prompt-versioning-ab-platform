@@ -1,0 +1,41 @@
+﻿case_id,customer_name,message
+CS001,Sara,My order arrived two days late. Can you tell me why?
+CS002,Youssef,"The package was delivered, but the box was empty."
+CS003,Mina,I received the wrong color. I ordered the blue version.
+CS004,Adam,I cannot sign in to my account after resetting my password.
+CS005,Lina,Could you explain how I can update my delivery address?
+CS006,Omar,I have been charged twice for the same order.
+CS007,Nadia,The product stopped working after one week of use.
+CS008,Karim,I would like to know when my order will be shipped.
+CS009,Salma,The tracking page has not changed for five days.
+CS010,Hamza,I received a damaged item and the outer package is torn.
+CS011,Imane,How can I cancel an order that has not shipped yet?
+CS012,Rayan,The discount code shown on your website is not accepted at checkout.
+CS013,Aya,I requested a size medium but received a size large.
+CS014,Mehdi,Your support team has not replied to my previous message.
+CS015,Hiba,Can I change the phone number associated with my account?
+CS016,Anas,"The payment was declined, but the amount appears as pending in my bank app."
+CS017,Mariam,I cannot download the invoice for my recent purchase.
+CS018,Ilyas,The item is missing a part that should be included in the box.
+CS019,Rim,Please tell me whether you deliver to my area.
+CS020,Sami,I selected express delivery but the order is using standard shipping.
+CS021,Kawtar,My account is locked and the unlock link does not work.
+CS022,Bilal,I want to know the warranty period for this product.
+CS023,Dounia,The replacement item has not arrived although it was approved last week.
+CS024,Amine,I accidentally entered an incorrect email address during checkout.
+CS025,Farah,"The product description said it included a charger, but none was in the package."
+CS026,Zakaria,I cannot apply my store credit to this purchase.
+CS027,Nour,"The delivery driver marked my order as delivered, but I did not receive it."
+CS028,Ismail,Can you help me understand the different subscription plans?
+CS029,Meryem,The website keeps showing an error when I try to place an order.
+CS030,Taha,"I received a notification that my order was cancelled, but I did not cancel it."
+CS031,Rania,I need to update the billing address on my receipt.
+CS032,Ayoub,"The item works, but one of its buttons is stuck."
+CS033,Sanae,Can I combine two orders into one shipment?
+CS034,Walid,I returned the item and would like to know whether the return was received.
+CS035,Ghita,The size guide is confusing. Which size should I choose?
+CS036,Reda,My loyalty points were not added after my purchase.
+CS037,Maha,"I received an email asking me to verify my account, but the link has expired."
+CS038,Yassine,The product overheats during normal use. What should I do?
+CS039,Kenza,I would like to change my delivery date if possible.
+CS040,Elias,I was promised a callback yesterday but nobody contacted me.

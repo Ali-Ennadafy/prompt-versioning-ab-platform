@@ -1,0 +1,41 @@
+﻿case_id,email_text,expected_category
+EM001,I am very disappointed. My order arrived broken and nobody has helped me.,Complaint
+EM002,Please refund the full amount charged for order 5821.,Refund Request
+EM003,The application crashes every time I open the settings page.,Technical Support
+EM004,What are your business hours on Saturday?,General Inquiry
+EM005,I have contacted you three times and still have no update about my missing parcel.,Complaint
+EM006,I would like my payment returned because I cancelled the order.,Refund Request
+EM007,I cannot connect my device to the mobile application.,Technical Support
+EM008,Do you ship to addresses outside the country?,General Inquiry
+EM009,Your service has been unreliable and this is the second delay this month.,Complaint
+EM010,Please let me know how to request reimbursement for a cancelled booking.,Refund Request
+EM011,The password reset page displays a server error.,Technical Support
+EM012,Can you send me the product specifications?,General Inquiry
+EM013,The item I received is completely different from what I purchased.,Complaint
+EM014,I was billed after cancelling my subscription. I want the charge refunded.,Refund Request
+EM015,My printer is connected but it will not print any documents.,Technical Support
+EM016,Is the warranty included in the listed price?,General Inquiry
+EM017,I am unhappy with the quality and would like someone to address this issue.,Complaint
+EM018,Please reverse the payment for the duplicate transaction.,Refund Request
+EM019,The website freezes when I upload the required document.,Technical Support
+EM020,Which payment methods do you accept?,General Inquiry
+EM021,The support experience has been unacceptable and I am still waiting for a solution.,Complaint
+EM022,I returned my purchase. Please process the refund to my original payment method.,Refund Request
+EM023,I receive an authentication error even though my credentials are correct.,Technical Support
+EM024,Do you offer discounts for students?,General Inquiry
+EM025,My delivery was mishandled and the package contents were damaged.,Complaint
+EM026,I no longer need this order. Please refund the payment if it is eligible.,Refund Request
+EM027,The latest update removed a feature and now the software will not start.,Technical Support
+EM028,Where can I find your installation guide?,General Inquiry
+EM029,I am frustrated that the advertised service was not provided.,Complaint
+EM030,I was charged for a service I did not use. I am requesting my money back.,Refund Request
+EM031,The device keeps disconnecting from Wi-Fi after a few minutes.,Technical Support
+EM032,Can I purchase this item in a physical store?,General Inquiry
+EM033,This is the wrong item again. The previous replacement was also incorrect.,Complaint
+EM034,Please cancel the renewal and refund the latest renewal charge.,Refund Request
+EM035,I cannot open the attached report; the file appears corrupted.,Technical Support
+EM036,What documents are needed to create a business account?,General Inquiry
+EM037,I am dissatisfied with the lack of communication about my order.,Complaint
+EM038,I would like to receive a refund for the unused portion of my plan.,Refund Request
+EM039,The checkout page returns error code 503 when I submit payment.,Technical Support
+EM040,Is there a limit to the number of items I can order?,General Inquiry
