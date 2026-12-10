@@ -779,6 +779,25 @@ def get_experiment_statistics(
             detail="Statistical analysis requires exactly two variants: A and B."
         )
 
+    minimum_executions = 30
+    result["minimum_executions_required"] = minimum_executions
+    result["winner_confirmation_allowed"] = (
+        result["total_executions"] >= minimum_executions
+    )
+
+    if not result["winner_confirmation_allowed"]:
+        result["decision_status"] = "Insufficient data"
+        result["decision_message"] = (
+            f"At least {minimum_executions} executions are required "
+            "before confirming a winner."
+        )
+    else:
+        result["decision_status"] = "Eligible for statistical decision"
+        result["decision_message"] = (
+            "Minimum execution requirement satisfied. "
+            "Review statistical significance before confirming a winner."
+        )
+
     return result
 
 
