@@ -1,5 +1,6 @@
 ﻿
 import time
+import random
 
 from typing import List
 
@@ -693,6 +694,8 @@ def get_blind_evaluation(
     results = db.query(models.ExperimentResult).filter(
         models.ExperimentResult.experiment_id == experiment_id
     ).all()
+
+    random.shuffle(results)
 
     return [
         schemas.BlindEvaluationItem(
