@@ -1,4 +1,4 @@
-
+﻿
 import time
 
 from typing import List
@@ -29,9 +29,14 @@ app = FastAPI(
 )
 
 
-# ==========================================
+@app.get("/health")
+def health_check():
+    return {
+        "status": "healthy",
+        "service": "Prompt Versioning & A/B Testing API"
+    }
+
 # PROMPT TEMPLATES
-# ==========================================
 
 @app.post(
     "/templates/",
@@ -116,9 +121,7 @@ def get_template(
     return template
 
 
-# ==========================================
 # PROMPT VERSIONING
-# ==========================================
 
 @app.post(
     "/templates/{template_id}/versions/",
@@ -273,10 +276,7 @@ def get_version_diff(
         "diff_text": diff_result
     }
 
-
-# ==========================================
 # ROOT
-# ==========================================
 
 @app.get("/")
 def root():
@@ -319,11 +319,7 @@ def promote_version(
     }
 
 
-
-
-# ==========================================
 # LLM GENERATION
-# ==========================================
 
 @app.post(
     "/generate",
@@ -549,9 +545,7 @@ def create_experiment_variant(
     return variant
 
 
-# ==========================================
 # EXECUTE A/B EXPERIMENT
-# ==========================================
 
 @app.post(
     "/experiments/{experiment_id}/execute",
@@ -584,9 +578,7 @@ def execute_experiment_endpoint(
         )
 
 
-# ==========================================
 # GET EXPERIMENT RESULTS
-# ==========================================
 
 @app.get(
     "/experiments/{experiment_id}/results",
@@ -608,9 +600,7 @@ def get_experiment_results(
     ).order_by(models.ExperimentResult.created_at.desc()).all()
 
 
-# ==========================================
 # GET EXPERIMENT METRICS
-# ==========================================
 
 @app.get(
     "/experiments/{experiment_id}/metrics",
@@ -758,7 +748,6 @@ def submit_human_evaluation(
     return evaluation
 
 
-
 @app.get("/experiments/{experiment_id}/statistics")
 def get_experiment_statistics(
     experiment_id: int,
@@ -799,5 +788,6 @@ def get_experiment_statistics(
         )
 
     return result
+
 
 
